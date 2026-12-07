@@ -6,7 +6,7 @@
     and they had no comforter; 
     and on the side of their oppressors there was power; 
     but they had no comforter.
-#### Keywords: Semantic Syntactic Analysi
+#### Keywords: Semantic Syntax/ Chinese NLP/ Sentiment Analysis
 #### Methodology Precedent: Holocaust Testimony
     Hypothesis:
 H1 (Measurement):
